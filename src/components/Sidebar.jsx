@@ -1,0 +1,1 @@
+export default function Sidebar({ activeTab, setActiveTab }) { return <div>Sidebar</div> }

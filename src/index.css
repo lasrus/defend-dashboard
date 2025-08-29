@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-sky-50 text-gray-800 font-sans;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-white rounded-xl shadow p-6;
+  }
+
+  .btn-primary {
+    @apply bg-sky-600 text-white px-4 py-2 rounded-lg hover:bg-sky-700 transition;
+  }
+
+  .sidebar {
+    @apply bg-sky-100 text-sky-900 w-64 min-h-screen p-6;
+  }
+
+  .sidebar-link {
+    @apply flex items-center gap-3 px-3 py-2 rounded-lg text-sky-800 hover:bg-sky-200 hover:text-sky-900 transition;
+  }
+
+  .sidebar-link-active {
+    @apply bg-sky-600 text-white;
+  }
+}

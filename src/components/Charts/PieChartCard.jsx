@@ -1,0 +1,1 @@
+export default function PieChartCard() { return <div>PieChart</div> }

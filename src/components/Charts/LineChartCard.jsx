@@ -1,0 +1,1 @@
+export default function LineChartCard() { return <div>LineChart</div> }

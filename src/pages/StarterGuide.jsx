@@ -1,0 +1,1 @@
+export default function StarterGuide() { return <div>Starter Guide</div> }
